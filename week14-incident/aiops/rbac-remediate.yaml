@@ -1,4 +1,3 @@
-# 실측 전
 # 조치용 계정(선택, D3). sre-lab 안에서 Deployment patch(rollout undo, restart)만 허용한다.
 # scale, delete, create, secrets, exec는 없다. 이 계정의 kubeconfig는 사람이 실행할 때만 쓴다.
 apiVersion: v1

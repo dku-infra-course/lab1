@@ -1,4 +1,3 @@
-# 실측 전
 # kube-prometheus-stack 실습용 최소 구성. 설치:
 #   helm install kps prometheus-community/kube-prometheus-stack -n monitoring --create-namespace \
 #     -f kps-values.yaml --set grafana.adminPassword='<YOUR_PASSWORD>'

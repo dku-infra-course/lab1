@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# 실측 전
 # ServiceAccount 토큰으로 전용 kubeconfig를 만든다. 토큰은 화면에 출력하지 않는다.
 # 컨트롤 노드(관리자 kubeconfig가 있는 곳)에서 실행한다. 만든 파일을 Claude Code를 쓰는 PC로 scp로 복사한다.
 # 사용: ./make-kubeconfig.sh [SA 이름, 기본 ai-reader] [유효 시간, 기본 2h]

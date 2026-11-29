@@ -1,4 +1,3 @@
-# 실측 전
 # frontend SLO 규칙. 적용: kubectl apply -f slo-rules.yaml
 # SLO: 가용성 99% (30일), 에러버짓 1%. 지표 이름은 podinfo 소스(pkg/api/http/metrics.go) 기준:
 #   http_requests_total{status}, http_request_duration_seconds_bucket{method,path,status}

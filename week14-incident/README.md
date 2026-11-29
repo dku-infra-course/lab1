@@ -1,7 +1,7 @@
-# 14주차 실습 코드: 장애 대응과 복구 (실측 전)
+# 14주차 실습 코드: 장애 대응과 복구
 
 ## settings.json 규칙 문법
-`Bash(kubectl get *)` 형식이다(끝의 `:*`와 같은 뜻). 평가 순서는 deny, ask, allow. 출처: https://code.claude.com/docs/en/permissions (research_2026-11-13). CLAUDE.md 자동 읽기는 lab-verifier가 확인한다. `.claude/settings.json`으로 복사해 쓴다.
+`Bash(kubectl get *)` 형식이다(끝의 `:*`와 같은 뜻). 평가 순서는 deny, ask, allow. 출처: https://code.claude.com/docs/en/permissions (2026-11-13 확인). `.claude/settings.json`으로 복사해 쓴다.
 
 ## 파일
 - `helm/podinfo-frontend-ha.yaml` topologySpreadConstraints와 PDB를 더한 frontend values

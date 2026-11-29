@@ -1,4 +1,3 @@
-# 실측 전
 # podinfo frontend. 설치:
 #   helm install frontend podinfo/podinfo -n sre-lab -f podinfo-frontend.yaml
 replicaCount: 2

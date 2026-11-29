@@ -1,4 +1,3 @@
-# 실측 전
 # podinfo backend (Redis 포함). 설치:
 #   helm repo add podinfo https://stefanprodan.github.io/podinfo
 #   helm install backend podinfo/podinfo -n sre-lab --create-namespace -f podinfo-backend.yaml

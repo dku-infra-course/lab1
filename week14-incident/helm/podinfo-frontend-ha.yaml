@@ -1,4 +1,3 @@
-# 실측 전
 # frontend 가용성 개선(SPOF 제거). 13주차 podinfo-frontend.yaml에 두 항목을 더한 값이다.
 #   helm upgrade frontend podinfo/podinfo -n sre-lab -f podinfo-frontend-ha.yaml
 # worker가 2대일 때 Pod가 서로 다른 노드에 퍼진다. 차트가 두 값을 모두 지원한다(values.yaml 확인).
