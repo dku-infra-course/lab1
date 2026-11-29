@@ -1,4 +1,3 @@
-# 실측 전
 # AI 에이전트용 읽기 전용 계정. secrets, configmaps, exec 권한은 주지 않는다.
 # 적용: kubectl apply -f rbac-readonly.yaml
 apiVersion: v1

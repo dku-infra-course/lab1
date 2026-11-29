@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# 실측 전
 # D3용 장애 주입: frontend를 존재하지 않는 이미지 태그로 배포한다 (ImagePullBackOff).
 # 관리자 kubeconfig로 사람이 실행한다. 에이전트에게 실행시키지 않는다.
 # 복구: helm rollback frontend -n sre-lab  (또는 kubectl -n sre-lab rollout undo deploy/frontend-podinfo)

@@ -1,4 +1,3 @@
-# 실측 전
 # 실행: kubectl apply -f k6-job.yaml ; kubectl -n sre-lab logs -f job/k6-load
 # 짧은 실행(30 -> 60 VU, 약 1분 15초): sed 's/value: "full"/value: "short"/' k6-job.yaml | kubectl apply -f -
 # 재실행: kubectl -n sre-lab delete job k6-load 후 다시 apply (스크립트 수정은 ConfigMap 반영 후)

@@ -1,4 +1,3 @@
-# 실측 전
 # 9주차 db 모듈과 같은 구성: Medium, Ubuntu_24.04, mariadb-server를 cloud-init으로 설치
 data "cloudstack_zone" "dku" {
   filter {

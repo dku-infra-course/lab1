@@ -1,6 +1,6 @@
 # D3 대안: Claude Code 유료 플랜이 없을 때
 
-예시 파일은 `aiops/CLAUDE.md`와 `aiops/settings.json`이다. 이 폴더는 같은 하네스(지침 · 읽기 전용 kubeconfig · 도구 제한 · 사람 승인)를 다른 도구에 옮기는 예시다. 모두 2026-11-22 공식 문서 기준이며 실측 전이다(lab-verifier 미실행). 문법이 바뀌면 공식 문서가 우선한다.
+예시 파일은 `aiops/CLAUDE.md`와 `aiops/settings.json`이다. 이 폴더는 같은 하네스(지침 · 읽기 전용 kubeconfig · 도구 제한 · 사람 승인)를 다른 도구에 옮기는 예시다. 모두 2026-11-22 공식 문서 기준이며 도구별로 실측하지 않았다. 문법이 바뀌면 공식 문서가 우선한다.
 
 ## 공통
 - 지침: `AGENTS.md`(이 폴더)를 작업 폴더에 복사한다. `<노드IP>`는 실제 값으로 바꾼다.
@@ -23,7 +23,7 @@
 - 권한: `codex.example.toml`을 `~/.codex/config.toml`에 반영한다(`sandbox_mode = "read-only"`, `approval_policy = "on-request"`). 명령별 allow/prompt/forbidden은 `codex-kubectl.rules.example`을 `~/.codex/rules/default.rules`로 복사한다(문서에 experimental 표기). 읽기 전용 샌드박스는 네트워크가 꺼져 있으므로 kubectl은 규칙의 allow나 승인으로 샌드박스 밖에서 실행된다.
 - 실행: `codex exec "프롬프트"`(기본 읽기 전용, Git 저장소 필요). 출처 https://learn.chatgpt.com/docs/non-interactive-mode
 - 계정: ChatGPT 계정(Plus 이상 표기) 로그인 또는 API 키(종량). 문서상 CLI는 무료 플랜 항목이 아니다. 변동 가능, 수업 시점 확인.
-- 미확인: kubeconfig와 tfvars 읽기를 막는 permissions 프로필 문법(공식 문서 확인). `.rules`가 `read-only` 안의 읽기 명령에 어떻게 적용되는지는 실측 전.
+- 미확인: kubeconfig와 tfvars 읽기를 막는 permissions 프로필 문법(공식 문서 확인). `.rules`가 `read-only` 안의 읽기 명령에 어떻게 적용되는지는 미확인.
 
 ## Gemini CLI (오픈소스, Apache-2.0)
 - 설치: `npm install -g @google/gemini-cli` 또는 `brew install gemini-cli`. 출처 https://github.com/google-gemini/gemini-cli

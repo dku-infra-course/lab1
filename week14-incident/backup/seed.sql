@@ -1,4 +1,3 @@
--- 실측 전
 -- 샘플 데이터. 각 행에 시각(created_at)이 있어 RPO(마지막 백업 이후 잃은 구간)를 잴 수 있다.
 CREATE DATABASE IF NOT EXISTS shop;
 USE shop;

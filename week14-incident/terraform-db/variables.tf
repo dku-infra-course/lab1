@@ -1,4 +1,3 @@
-# 실측 전
 variable "api_url" {
   description = "CloudStack API 엔드포인트"
   type        = string

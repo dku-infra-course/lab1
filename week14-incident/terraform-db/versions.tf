@@ -1,4 +1,3 @@
-# 실측 전
 # DB VM 1대 (14주차 백업·복원 실습). 클러스터와 별도 state를 쓴다.
 terraform {
   required_version = ">= 1.0"
